@@ -1,0 +1,1 @@
+Contributing to the learn platform might seem daunting at first but we've tried to make it as accessible as possible.
